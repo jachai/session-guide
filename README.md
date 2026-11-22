@@ -1,3 +1,18 @@
+> **Moved: this repository is archived and no longer updated.**
+> `session-guide` now lives in [jachai/jethro](https://github.com/jachai/jethro) (`plugins/session-guide`), together with
+> the other session plugins. New versions are published there only.
+>
+> To switch, in Claude Code:
+>
+> ```
+> /plugin marketplace add jachai/jethro
+> /plugin install session-guide@jethro
+> ```
+>
+> If you installed `session-guide` from this repository, remove it first so the hooks do not run twice:
+> `/plugin uninstall session-guide@session-guide` and `/plugin marketplace remove session-guide`. Your plugin data is kept.
+> `/plugin install jethro@jethro` installs the whole suite.
+
 <p align="center"><img src="docs/icon-256.png" width="96" alt=""></p>
 
 # session-guide
